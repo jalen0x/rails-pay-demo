@@ -1,6 +1,6 @@
 class User < ApplicationRecord
-  pay_customer stripe_attributes: :stripe_attributes
-
+  pay_customer stripe_attributes: :stripe_attributes, default_payment_processor: :stripe
+  after_create_commit -> { self.set_payment_processor :stripe }
 
   def stripe_attributes(pay_customer)
     {
