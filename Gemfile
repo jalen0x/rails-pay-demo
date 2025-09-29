@@ -64,7 +64,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "pay", "~> 11.1"
+gem "pay", "~> 11.2"
 
 # To use Stripe, also include:
 gem "stripe", "~> 15.3"
