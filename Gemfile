@@ -67,7 +67,7 @@ end
 gem "pay", "~> 11.1"
 
 # To use Stripe, also include:
-gem "stripe", "~> 15.3"
+gem "stripe", "~> 16.0"
 
 # To use Receipts gem for creating invoice and receipt PDFs, also include:
 gem "receipts", "~> 2.4"
